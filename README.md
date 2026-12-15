@@ -22,6 +22,4 @@ Open http://localhost:8000. Use an HTTP server because the navigation loads HTML
 
 When replacing the CV, keep its filename or update the download links. Keep published articles, manuscripts under review, and accepted future contributions in their respective groups.
 
-The Nano Energy article (2024, volume 129, Article 110082) deliberately uses the published title, "One-step fabrication of functionalized electrodes on 3D-printed polymers for triboelectric nanogenerators," and includes J.-T. Tsai after J. Lee in the author list. These corrections follow the first page of the [published paper hosted by Purdue](https://engineering.purdue.edu/StickTronics/wp-content/uploads/2024/09/2024-Nano-Energy_Martin.pdf), which differs from the CV. The CV file itself is unchanged.
-
 Feel free to download this website for your own personal use.
