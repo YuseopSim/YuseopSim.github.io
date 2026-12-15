@@ -16,7 +16,7 @@ Images are stored locally without modification. Bibliographic details and manusc
 - Figure 1, "Robot joints and human motions," in Yuseop Sim, Jaehwan Kong, Seong-Sig Choi, and Hak Yi, [Active-Assistive Control Based on Dynamic Moving Window for Trajectory Tracking of an Upper Limb Exoskeleton in Assisted Rehabilitation](https://doi.org/10.3390/s26072160), *Sensors* 26(7), 2160 (2026).
 - [Original figure](https://mdpi-res.com/sensors/sensors-26-02160/article_deploy/html/images/sensors-26-02160-g001.png).
 - © 2026 the authors. The article and figure are published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), as stated on the article page.
-- The photograph shows the wearable device and its elbow and wrist motions. It is used for the rehabilitation research overview and the corresponding publication thumbnail.
+- The photograph shows the wearable device and its elbow and wrist motions. It illustrates the wearable-robot foundation of the manufacturing robotics overview and the corresponding Sensors publication; it is not an RCIM experiment photograph.
 
 ## Additional publication figures
 
