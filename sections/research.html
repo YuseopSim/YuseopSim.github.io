@@ -1,116 +1,135 @@
-<!DOCTYPE html>
-<html lang="en">
+<section class="page-section" aria-labelledby="research-heading">
+  <header class="section-header">
+    <p class="section-kicker">Research</p>
+    <h1 id="research-heading">Intelligent sensing and robotics for manufacturing</h1>
+    <p class="section-lead">My research connects machine sound, artificial intelligence, digital twins, and robotics to
+      understand manufacturing processes and support automation on the shop floor.</p>
+  </header>
 
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Research – Yuseop Sim</title>
-    <link rel="stylesheet" href="style.css" />
-    <style>
-        .paper-entry {
-            display: flex;
-            align-items: flex-start;
-            gap: 20px;
-            margin-bottom: 30px;
-            background-color: #fff;
-            padding: 15px;
-            border-radius: 10px;
-            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
-            min-height: 140px;
-        }
-
-        .paper-image {
-            flex-shrink: 0;
-            width: 120px;
-            height: 120px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            border-radius: 8px;
-            background-color: #f0f0f0;
-        }
-
-        .paper-image img {
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain;
-        }
-
-        .paper-info {
-            flex: 1;
-        }
-
-        .paper-info h3 {
-            margin: 0 0 5px;
-            font-size: 1.1em;
-            color: #333;
-        }
-
-        .paper-info .authors {
-            font-size: 0.95em;
-            color: #555;
-            margin: 5px 0;
-        }
-
-        .paper-info .journal {
-            font-size: 0.9em;
-            color: #777;
-            font-style: italic;
-            margin: 5px 0;
-        }
-
-        .paper-links a {
-            font-size: 0.9em;
-            color: #007bff;
-            text-decoration: none;
-        }
-
-        .paper-links a:hover {
-            text-decoration: underline;
-        }
-    </style>
-</head>
-
-<body>
-    <div class="research-section">
-        <h1>Researches</h1>
-
-        <div class="paper-entry">
-            <div class="paper-image">
-                <img src="images/publications/zero_shot_robot.png" alt="Zero-shot Robot Manipulation" />
-            </div>
-            <div class="paper-info">
-                <h3>Zero-shot autonomous robot manipulation via natural language</h3>
-                <p class="authors">Changheon Han, Hojun Lee, <strong>Yuseop Sim</strong>, Jiho Lee</p>
-                <p class="journal"><em>Manufacturing Letters</em>, September 2024</p>
-                <div class="paper-links">
-                    <a href="https://www.researchgate.net/publication/384436416_Zero-shot_autonomous_robot_manipulation_via_natural_language"
-                        target="_blank">PDF</a>
-                </div>
-            </div>
+  <div class="research-grid">
+    <article class="research-card">
+      <figure class="research-image">
+        <img src="images/publications/stamping-sound.png" width="774" height="632" loading="lazy"
+          alt="Generative models augment stamping sound data for latent-space anomaly detection." />
+        <figcaption class="meta">Generative modeling of stamping sound for anomaly detection.</figcaption>
+      </figure>
+      <div class="research-content">
+        <h2>Machine sound and industrial AI</h2>
+        <p>I study how machine sound can reveal operating conditions and early signs of abnormal behavior. My work
+          includes internal sound sensors, spectral data augmentation, generative models for stamping sound, and
+          manufacturing acoustic data pipelines.</p>
+        <p>Applications span machine tools, cold spray powder flow, and battery spark detection. These projects connect
+          sensing hardware with machine learning for condition monitoring and predictive maintenance.</p>
+        <div class="paper-links">
+          <a href="#publication/stamping-sound">Stamping sound modeling</a>
+          <a href="#publication/structured-augmentation">Spectral data augmentation</a>
+          <a href="#publication/powder-flow">Cold spray diagnosis</a>
         </div>
+      </div>
+    </article>
 
-        <div class="paper-entry">
-            <div class="paper-image">
-                <img src="images/publications/exoskeleton_digital_twin.png" alt="Exoskeleton Digital Twin" />
-            </div>
-            <div class="paper-info">
-                <h3>Integration of an exoskeleton robotic system into a digital twin for industrial manufacturing
-                    applications</h3>
-                <p class="authors">Hoonmin Park, Minchul Shin, Gyubok Choi, <strong>Yuseop Sim</strong>, Jiho Lee,
-                    Huitaek Yun, Martin Byung Guk Jun, Gyuman Kim, Younghun Jeong, Hak Yi</p>
-                <p class="journal"><em>Kyungpook National University</em></p>
-                <div class="paper-links">
-                    <a href="https://research.knu.ac.kr/en/publications/integration-of-an-exoskeleton-robotic-system-into-a-digital-twin-/fingerprints/"
-                        target="_blank">PDF</a>
-                </div>
-            </div>
+    <article class="research-card">
+      <figure class="research-image">
+        <img src="images/idetc_cie2025/framework.png" width="1182" height="999" loading="lazy"
+          alt="I2DTM connects an immersive factory digital twin, machine data, and an avatar robot." />
+        <figcaption class="meta">I2DTM: an immersive and interactive digital twin metaverse.</figcaption>
+      </figure>
+      <div class="research-content">
+        <h2>Digital twins and connected manufacturing</h2>
+        <p>I develop digital twins that connect physical equipment, sensor data, and interactive virtual environments.
+          My work includes factory-scale digital twins with multisensory avatar robots, roll-to-roll process models,
+          and virtual sensing.</p>
+        <p>Related research explores extended reality for process monitoring and conversational access to machine data
+          through large language models. Current project work also integrates digital twins and robotic automation
+          for additive manufacturing and X-ray diffraction workflows.</p>
+        <div class="paper-links">
+          <a href="#publication/i2dtm">I2DTM</a>
+          <a href="#publication/cnc-talks">CNC-talks</a>
+          <a href="#research/project-videos">Watch project demonstrations</a>
+          <a href="#project">Related projects</a>
         </div>
+      </div>
+    </article>
 
-        <!-- additional -->
+    <article class="research-card">
+      <figure class="research-image">
+        <img src="images/iros2025/easeir.png" width="2763" height="1824" loading="lazy"
+          alt="EASEIR represents robot safe sets for motion planning in manufacturing workspaces." />
+        <figcaption class="meta">EASEIR: safe-set estimation for high-dimensional motion planning.</figcaption>
+      </figure>
+      <div class="research-content">
+        <h2>Robotic perception and motion planning</h2>
+        <p>My collaborative research addresses object localization, pose validation, and motion planning for robotic
+          manufacturing. It includes implicit representations for safe-set estimation, vision-based object
+          localization, and natural-language robot manipulation.</p>
+        <p>On the hardware side, I developed a blow-type end-effector module for a collaborative robot to remove
+          machining chips. This work connects perception and planning with practical manufacturing tasks.</p>
+        <div class="paper-links">
+          <a href="#publication/easeir">EASEIR</a>
+          <a href="#publication/safe-autonomy">Perception and planning review</a>
+          <a href="#publication/zero-shot">Natural-language manipulation</a>
+        </div>
+      </div>
+    </article>
+  </div>
 
+  <section class="section-group" id="project-videos" aria-labelledby="project-videos-heading">
+    <h2 id="project-videos-heading">Project demonstrations</h2>
+    <p>See the digital twin and avatar robot platforms in operation, from immersive factory views to physical robot control.</p>
+    <div class="video-gallery">
+      <article class="video-card">
+        <h3 id="alchemist-video-heading">Alchemist / FROG demonstration</h3>
+        <video controls playsinline preload="none" width="1280" height="720"
+          poster="video/alchemist-poster.jpg" aria-labelledby="alchemist-video-heading"
+          aria-describedby="alchemist-video-description">
+          <source src="video/alchemist-demo.mp4" type="video/mp4" />
+          Your browser does not support embedded video. <a href="video/alchemist-demo.mp4">Open the Alchemist demonstration.</a>
+        </video>
+        <p id="alchemist-video-description">A mobile robot demonstration combining sound localization, 3D scanning and
+          reachability analysis, digital twin target selection, contact force control, and manufacturing audio reconstruction.</p>
+        <p class="meta">1:15 &middot; <a href="video/alchemist-demo.mp4">Open MP4</a></p>
+      </article>
+
+      <article class="video-card">
+        <h3 id="mmrl-frog-video-heading">FROG avatar robot and remote operation</h3>
+        <video controls playsinline preload="none" width="1280" height="720"
+          poster="video/mmrl-frog-poster.jpg" aria-labelledby="mmrl-frog-video-heading"
+          aria-describedby="mmrl-frog-video-description">
+          <source src="video/mmrl-frog.mp4" type="video/mp4" />
+          Your browser does not support embedded video. <a href="video/mmrl-frog.mp4">Open the FROG demonstration.</a>
+        </video>
+        <p id="mmrl-frog-video-description">Real and virtual factory views show the FROG mobile robot, synchronized
+          localization, remote control, and a VR interface for monitoring manufacturing equipment.</p>
+        <p class="meta">1:25 &middot; <a href="video/mmrl-frog.mp4">Open MP4</a></p>
+      </article>
+
+      <article class="video-card">
+        <h3 id="mmrl-dt-video-heading">MMRL overview and digital twin demonstration</h3>
+        <video controls playsinline preload="none" width="1280" height="720"
+          poster="video/mmrl-digital-twin-poster.jpg" aria-labelledby="mmrl-dt-video-heading"
+          aria-describedby="mmrl-dt-video-description">
+          <source src="video/mmrl-digital-twin.mp4" type="video/mp4" />
+          Your browser does not support embedded video. <a href="video/mmrl-digital-twin.mp4">Open the MMRL digital twin demonstration.</a>
+        </video>
+        <p id="mmrl-dt-video-description">An overview of Purdue's Manufacturing and Materials Research Laboratories,
+          followed by a mobile robot demonstration with factory digital twins, localization, and VR remote control.</p>
+        <p class="meta">4:12 &middot; <a href="video/mmrl-digital-twin.mp4">Open MP4</a></p>
+      </article>
     </div>
-</body>
+  </section>
 
-</html>
+  <section class="section-group" aria-labelledby="rehabilitation-heading">
+    <h2 id="rehabilitation-heading">Foundations in rehabilitation robotics</h2>
+    <p>My earlier work at Kyungpook National University focused on the design and control of robotic mechanisms,
+      including upper-limb rehabilitation devices, haptic interfaces, and mobile robots. My master's thesis examined
+      the optimal design of a two-degree-of-freedom wearable upper-limb rehabilitation robot for activities of daily
+      living.</p>
+    <p>Related publications investigate active-assistive exoskeleton control, patient-specific robotic replicas, and
+      the integration of exoskeleton systems with digital twins for manufacturing.</p>
+    <div class="paper-links">
+      <a href="#publication/active-assistive">Active-assistive exoskeleton control</a>
+      <a href="#publication/exoskeleton-twin">Exoskeleton digital twin</a>
+      <a href="#publication">Full publication list</a>
+    </div>
+  </section>
+</section>

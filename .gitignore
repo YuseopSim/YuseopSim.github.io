@@ -1,0 +1,5 @@
+# Keep user-supplied full-resolution video originals locally.
+# Browser-ready derivatives and posters in video/ are versioned.
+/video/Alchemist_Video.mp4
+/video/MMRL_DT.mp4
+/video/MMRL_Frog.mp4

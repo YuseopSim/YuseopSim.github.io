@@ -5,23 +5,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Yuseop Sim</title>
+  <meta name="description" content="Yuseop Sim is a Ph.D. student at Purdue University researching machine sound monitoring, manufacturing AI, digital twins, and robotics." />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="images/icons/favicon.ico" />
 </head>
 
 <body>
-  <!-- Navigation -->
-  <nav id="navbar">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <nav id="navbar" aria-label="Main navigation">
+    <a class="site-name" href="#home">Yuseop Sim</a>
     <ul>
-      <li><a href="#" data-section="home">Home</a></li>
-      <li><a href="#" data-section="research">Research</a></li>
-      <li><a href="#" data-section="teaching">Teaching</a></li>
-      <li><a href="#" data-section="publication">Publication</a></li>
-      <li><a href="#" data-section="project">Project</a></li>
+      <li><a href="#home" data-section="home">Home</a></li>
+      <li><a href="#research" data-section="research">Research</a></li>
+      <li><a href="#teaching" data-section="teaching">Teaching</a></li>
+      <li><a href="#publication" data-section="publication">Publications</a></li>
+      <li><a href="#project" data-section="project">Projects</a></li>
     </ul>
   </nav>
 
-  <!-- Content Container -->
-  <div id="content"></div>
+  <main id="content" tabindex="-1" aria-busy="true">
+    <p class="loading-message" role="status">Loading…</p>
+  </main>
+  <noscript><p class="noscript-message">Please enable JavaScript to browse this site, or <a href="documents/CV_Yuseop.pdf">download my CV</a>.</p></noscript>
+  <footer class="site-footer">Yuseop Sim <span aria-hidden="true">·</span> Purdue University <span aria-hidden="true">·</span> <a href="mailto:sim46@purdue.edu">sim46@purdue.edu</a></footer>
 
   <script src="js/main.js"></script>
 </body>
